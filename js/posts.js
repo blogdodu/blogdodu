@@ -1239,7 +1239,7 @@ const postsData =
 		content:
 		`
 				<p>nem tudo que o calendário dita é o que a terra sente, nem o que o norte celebra é o que o sul vive.....</p>
-				<p>eu sei, essas afirmações são óbvias, mas então por que, recorrentemente, seguimos ritos que não pertencem ao nosso solo, que não se conectam com a natureza que nos cerca, por exemplo, por que comemorando o natal, por aqui, como é por lá, em dezembro, simulando um frio, neve e tradições que não fazem o menor sentido pra quem está no verão???</p>
+				<p>eu sei, essas afirmações são óbvias, mas então por que, recorrentemente, seguimos ritos que não pertencem ao nosso solo, festas que não se conectam com a natureza que nos cerca, por exemplo, por que comemoramos o natal, por aqui, como é por lá, em dezembro, simulando um frio, neve e tradições que não fazem o menor sentido pra quem está no verão???</p>
 				<p>essas questões, que parecem sussurros de uma sabedoria ancestral, são freqüentemente abafadas pelo ruído de um mundo que insiste em uniformizar os ritmos....</p>
 				<p>simples, fomos ensinadas(os) a olhar para cima, para o hemisfério de lá, esquecendo que nossos pés pisam o hemisfério de cá....</p>
 				<p>então, este ensaio se propõe a ser um momento dedicado a iniciar este mergulho.... uma reflexão sobre como a roda do ano gira por essas bandas, o descompasso dos feriados do calendário e como a nossa realidade local muitas vezes grita em silêncio contra tradições que não nos abraçam..... começando pelo o que deveria ser o nosso natal....</p>
