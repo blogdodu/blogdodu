@@ -3312,7 +3312,7 @@ const postsData =
 			<br>
 				<p>qualquer ponto de um círculo é um começo, um fim e um recomeço....</p>
 				<p>mas além disso é um ângulo de visão que nunca mais poderá ser apreciado novamente... pois a cada volta nos tornamos diferentes e apreciamos o ciclo modificado pelo tempo e por nós mesmas(os)....</p>
-				<p>hoje, dia 29 de dezembro, está distante um ano do próximo dia 29 de dezembro.... é assim que comemoramos aniversários, é o nosso reinício de ciclo...... então, todos os dias é um reinício de ciclo, todas horas, todos os momentos....</p>
+				<p>hoje, dia 23 de fevereiro, está distante um ano do próximo dia 23 de fevereiro.... é assim que comemoramos aniversários, é o nosso reinício de ciclo...... então, todos os dias é um reinício de ciclo, todas horas, todos os momentos....</p>
 				<p>sendo assim, porque esperar a segunda para iniciar na academia, as férias para descansar e cuidar de si, o ano virar para colocar em prática metas de mudança....</p>
 				<p>quando fazemos isso, procrastinamos nossa vida, nosso principal ciclo, e não percebemos que a vida está passando.....</p>
 				<p>o filósofo heráclito já nos alertava que "não podemos entrar duas vezes no mesmo rio", pois tanto o rio quanto nós já somos outros....</p>
@@ -3387,7 +3387,7 @@ const postsData =
 				<p><strong>♦ o eterno retorno e o agora ♦</strong></p>
 			<br>
 				<p>nietzsche propôs a idéia do "eterno retorno", um pensamento experimental: e se você tivesse que viver esta mesma vida, exatamente como ela é, infinitas vezes, cada alegria, cada dor, cada momento banal, repetidos eternamente.... como você viveria sabendo disso????</p>
-				<p>essa pergunta nos convida a uma reflexão profunda sobre como habitamos esse fluxo constante entre o que fomos e o que seremos....</p>
+				<p>partindo dessa provocação, proponho deslocar a questão, da repetição, nos convidando a uma reflexão profunda sobre como habitamos esse fluxo constante entre o que fomos e o que seremos....</p>
 				<p>se cada momento fosse se repetir infinitamente, como você o viveria?????</p>
 				<p>com pressa para que passe logo ou com a atenção plena de quem sabe que cada segundo é precioso e irrepetível em sua singularidade???</p>
 				<p>mas o eterno retorno não é apenas um exercício filosófico abstrato, é um convite para vivermos cada momento como se fosse, simultaneamente, a primeira e a última vez....</p>
@@ -3401,7 +3401,7 @@ const postsData =
 				<p>a cada instante, temos a chance de dizer: "a partir daqui, serei diferente".... não porque o calendário mudou, mas porque nós decidimos mudar....</p>
 			<br>
 			<hr class="divisor-fino-longo">
-				<p><strong>♦ a ponte parra novos eus ♦</strong></p>
+				<p><strong>♦ a ponte para novos eus ♦</strong></p>
 			<br>
 				<p>este entendimento dos ciclos como oportunidades constantes de recomeço nos leva naturalmente a questionar quem somos....</p>
 				<p>se podemos recomeçar a qualquer momento, então quem é esse "eu" que persiste através das mudanças??? quem somos nós, além das máscaras que usamos e dos papéis que desempenhamos???</p>
